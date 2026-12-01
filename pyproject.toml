@@ -40,10 +40,10 @@ audio = [
 ]
 develop = [
   "black==26.10.1",
-  "coverage==7.16.2",
+  "coverage==7.17.5",
   "flake8-pyproject==1.2.4",
   "isort==9.0.2",
-  'pre-commit==4.6.2',
+  'pre-commit==4.7.0',
 ]
 packaging = [
   "build",
